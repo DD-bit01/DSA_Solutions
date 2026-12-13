@@ -13,4 +13,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/DD-bit01/DSA_Solutions/tree/master/2295-replace-elements-in-an-array) |
+## String
+|  |
+| ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/DD-bit01/DSA_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 <!---LeetCode Topics End-->
